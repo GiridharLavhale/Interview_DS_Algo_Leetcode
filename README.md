@@ -341,6 +341,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
+| [1844-replace-all-digits-with-characters](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/2264-largest-3-same-digit-number-in-string) |
