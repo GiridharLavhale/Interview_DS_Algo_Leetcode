@@ -414,6 +414,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -536,4 +537,8 @@
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/GiridharLavhale/Interview_DS_Algo_Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
